@@ -1,0 +1,4 @@
+train: D:\labeling1\Data1\train
+val: D:\labeling1\Data1\valid
+nc: 2
+names: ['car','bike']
